@@ -1,1 +1,28 @@
-{"repository":"","intro":"Meet Volt Chat. A modern desktop messaging experience for you and your friends.","features":["Direct messaging","Friends and profiles","Custom themes","Notifications"],"photos":[],"roadmap":["Improved voice calls","Media and file sharing","Screen sharing"],"support":"Support information will be added here."}
+{
+  "repository": "",
+  "intro": "Meet Volt Chat. A modern desktop messaging experience for you and your friends.",
+  "features": [
+    "Direct messaging",
+    "Friends & contact requests",
+    "Personal profiles & banners",
+    "Custom themes",
+    "Private servers",
+    "Cloud messaging"
+  ],
+  "photos": [
+    {
+      "url": "images/main.webp",
+      "caption": "Friends & messaging (personal details hidden)"
+    },
+    {
+      "url": "images/login.webp",
+      "caption": "Welcome to Volt Chat"
+    }
+  ],
+  "roadmap": [
+    "Improved voice calls",
+    "Media and file sharing",
+    "Screen sharing"
+  ],
+  "support": "Support information will be added here."
+}
