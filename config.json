@@ -11,11 +11,11 @@
   ],
   "photos": [
     {
-      "url": "images/main.webp",
+      "url": "./main.webp",
       "caption": "Friends & messaging (personal details hidden)"
     },
     {
-      "url": "images/login.webp",
+      "url": "./login.webp",
       "caption": "Welcome to Volt Chat"
     }
   ],
